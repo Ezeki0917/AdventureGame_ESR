@@ -259,4 +259,8 @@ public Lever? FindLever(string name)
 
 	return null;
 }
+public bool RemoveGoblin(Goblin goblin)
+{
+	return _goblins.Remove(goblin);
+}
 }
