@@ -111,7 +111,9 @@ public class Program
 			if (selected is null)
 			{
 				Console.WriteLine($"Unknown command. Use {GO} <direction>, {LOOK}, {TAKE} <item name>, " +
-				$"{DROP} <item name>, {USE} <item name>, {OPEN} <object name>, {INVENTORY}, or {QUIT}.");
+				$"{DROP} <item name>, {USE} <item name>, {OPEN} <object name>, " +
+				$"{INTERACT} <object name>, {INVENTORY}, or {QUIT}.");
+				continue;
 			}
 
 			if (!selected.HasValidArguments(words, out string syntaxMessage))
